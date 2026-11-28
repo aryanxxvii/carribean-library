@@ -1988,47 +1988,6 @@
         "videoCodec": "HEVC"
       }
     },
-    "film-3d4687688a3f8a88c303ee3a": {
-      "rev": "1795789989952-5c588f6c-b446-4ae6-bdaa-65955fdcd755",
-      "value": {
-        "title": "October",
-        "year": "2018",
-        "poster": "https://m.media-amazon.com/images/M/MV5BZWZmZjU4MjMtOGEyNi00MTQ2LTgxZDItNmQ3OGU1MjVmMDkzXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
-        "description": "Dan (Varun Dhawan) is living the life of any carefree 21 year old, revolving around a bunch of friends and fellow hotel interns who feed off each other's everyday moments, their ups and downs. Shiuli (Banita Sandhu) is one such intern at the same hotel, who at times is at a receiving end of Dan's audaciousness. Life goes on until a sudden turn of events smashes Dan and Shiuli's lives together, into a bond that's unlike any 21 year olds. The emotional connection between them goes through a metamorphoses that brings out a form of love that's unlike any other eventually leading to an internal awakening. October is not a Love Story, but rather a story about love.",
-        "director": "Shoojit Sircar",
-        "genre": "Drama, Romance",
-        "runtime": 115,
-        "rating": 7.6,
-        "cast": "Varun Dhawan, Banita Sandhu, Gitanjali Rao",
-        "imdb": "tt7700730",
-        "origin": "India",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/6Z3e850z4TNBUo4OviVRfwjK5O3.jpg"
-      },
-      "file": {
-        "size": 11235404384,
-        "name": "October (2018).mkv",
-        "container": "MKV",
-        "edition": "",
-        "audio": [
-          {
-            "format": "DTS-HD MA",
-            "title": "mkvCinemas",
-            "language": "hin",
-            "channels": 6,
-            "layout": "5.1",
-            "default": true
-          }
-        ],
-        "width": 1920,
-        "height": 800,
-        "resolution": "1080p",
-        "aspect": "2.39:1",
-        "formats": [],
-        "videoCodec": "H.264"
-      }
-    },
     "film-3fafbd9b6a6334df8c2da653": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": {
@@ -2898,22 +2857,22 @@
       }
     },
     "film-5ae4548db575c1aec33a7878": {
-      "rev": "0000000000000-00000000-0000-4000-8000-000000000000",
+      "rev": "1795882469028-80367823-9416-49a4-b915-6c9dc4dd241a",
       "value": {
-        "title": "L A  Confidential",
+        "title": "L.A. Confidential",
         "year": "1997",
-        "poster": "",
-        "description": "",
-        "director": "",
-        "genre": "",
-        "runtime": 0,
-        "rating": 0,
-        "cast": "",
-        "imdb": "",
-        "origin": "",
+        "poster": "https://m.media-amazon.com/images/M/MV5BODdiMjY1OGYtNDk0NC00NGQ1LWI4MDItOTJhMTM0YjE1YTAzXkEyXkFqcGc@._V1_QL75_UY562_CR2,0,380,562_.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/hUn13Hom8OWMYpR1ay0diwswwdP.jpg",
+        "description": "1950s' Los Angeles is the seedy backdrop for this intricate noir-ish tale of police corruption and Hollywood sleaze. Three very different cops are all after the truth, each in their own style: Ed Exley, the golden boy of the police force, willing to do almost anything to get ahead, except sell out; Bud White, ready to break the rules to seek justice, but barely able to keep his raging violence under control; and Jack Vincennes, always looking for celebrity and a quick buck until his conscience drives him to join Exley and White down the one-way path to find the truth behind the dark world of L.A. crime.",
+        "director": "Curtis Hanson",
+        "genre": "Crime, Drama, Mystery",
+        "runtime": 138,
+        "rating": 8.2,
+        "cast": "Kevin Spacey, Russell Crowe, Guy Pearce",
+        "imdb": "tt0119488",
+        "origin": "United States",
         "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/hUn13Hom8OWMYpR1ay0diwswwdP.jpg"
+        "catalogued": true
       },
       "file": {
         "size": 4229124074,
@@ -3351,71 +3310,6 @@
         "videoCodec": "H.264"
       }
     },
-    "film-7379faa9d1e199fb8b1ab3e8": {
-      "rev": "1795286910492-2112979d-4202-4512-923b-eb8bc6ce0dee",
-      "value": {
-        "title": "Avengers: Endgame",
-        "year": "2019",
-        "poster": "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
-        "description": "After the devastating events of Avengers: Infinity War (2018), the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos's actions and undo the chaos to the universe, no matter what consequences may be in store, and no matter who they face...",
-        "director": "Anthony Russo, Joe Russo",
-        "genre": "Action, Adventure, Sci-Fi",
-        "runtime": 181,
-        "rating": 8.4,
-        "cast": "Robert Downey Jr., Chris Evans, Mark Ruffalo",
-        "imdb": "tt4154796",
-        "origin": "United States",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg"
-      },
-      "file": {
-        "size": 24575173512,
-        "name": "Avengers - Endgame Encore (2026).mkv",
-        "container": "MKV",
-        "edition": "",
-        "audio": [
-          {
-            "format": "Dolby Atmos · Dolby Digital Plus",
-            "title": "Org JHS English DDP 5.1 Atmos ~ 768Kbps",
-            "language": "eng",
-            "channels": 6,
-            "layout": "5.1",
-            "default": true
-          },
-          {
-            "format": "Dolby Digital Plus",
-            "title": "Org JHS Hindi DDP 5.1 ~ 192Kbps",
-            "language": "hin",
-            "channels": 6,
-            "layout": "5.1",
-            "default": false
-          },
-          {
-            "format": "Dolby Digital Plus",
-            "title": "Org JHS Tamil DDP 5.1 ~ 192Kbps",
-            "language": "tam",
-            "channels": 6,
-            "layout": "5.1",
-            "default": false
-          },
-          {
-            "format": "Dolby Digital Plus",
-            "title": "Org JHS Telugu DDP 5.1 ~ 192Kbps",
-            "language": "tel",
-            "channels": 6,
-            "layout": "5.1",
-            "default": false
-          }
-        ],
-        "width": 3840,
-        "height": 2160,
-        "resolution": "4K",
-        "aspect": "1.78:1",
-        "formats": [],
-        "videoCodec": "HEVC"
-      }
-    },
     "film-750903486954071da09f0360": {
       "rev": "1795544101212-7bebea72-51d2-4120-9c8a-740c78087778",
       "value": {
@@ -3686,22 +3580,22 @@
       }
     },
     "film-7b1a54c9b349c5f4f718deff": {
-      "rev": "0000000000000-00000000-0000-4000-8000-000000000000",
+      "rev": "1795879012230-a2cc2d13-12d7-44d0-bd61-1c31f26befc2",
       "value": {
         "title": "Touching the Void",
-        "year": "2003",
-        "poster": "",
-        "description": "",
-        "director": "",
-        "genre": "",
-        "runtime": 0,
-        "rating": 0,
-        "cast": "",
-        "imdb": "",
-        "origin": "",
+        "year": "2004",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMjExMzQ1NzMxOV5BMl5BanBnXkFtZTcwOTcyMDUyMQ@@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/7c4vVXeI1m1wR4jGZHlR6GawgxH.jpg",
+        "description": "In 1985 two friends, Joe Simpson and Simon Yates, set out to climb Siula Grande in Peru via the West Face, a hitherto unaccomplished feat by any climber. After a tough ascent they succeed but on the descent they run into significant problems. Soon they are both in dire danger and the chances of surviving are slim.",
+        "director": "Kevin Macdonald",
+        "genre": "Documentary, Adventure, Drama",
+        "runtime": 106,
+        "rating": 7.9,
+        "cast": "Simon Yates, Joe Simpson, Brendan Mackey",
+        "imdb": "tt0379557",
+        "origin": "United Kingdom, United States",
         "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/7c4vVXeI1m1wR4jGZHlR6GawgxH.jpg"
+        "catalogued": true
       },
       "file": {
         "size": 18224359499,
@@ -5022,49 +4916,6 @@
         "videoCodec": "HEVC"
       }
     },
-    "film-b32ddd8d75bfd7722d199532": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": {
-        "title": "Deewaar",
-        "year": "1975",
-        "poster": "https://m.media-amazon.com/images/M/MV5BMTU2NTYyOTA3NV5BMl5BanBnXkFtZTcwMDMyNjEzMQ@@._V1_SX300.jpg",
-        "description": "The movie tells the story of two brothers, Vijay and Ravi Verma, who follow different career paths: Vijay is a smuggler and Ravi the policeman who is asked to hunt Vijay down. Vijay Verma (Amitabh Bachchan) and Ravi Verma (Shashi Kapoor) are the sons of a trade unionist, Anand Verma(Satyen Kappu), who was defeated and disgraced by the management of his firm using his family as bait. Unable to bear the public disgrace father deserts the family, and the sons are raised by their mother(Nirupa Roy)who brings them to Bombay City, who suffers the trials and tribulations of a poor single mother. Vijay Verma, the elder brother, grows up with an acute awareness of his father's humiliation and is victimized for his father's supposed misdeeds. In the process of fighting for his rights Vijay, who starts out as a boot polisher and becomes a dockyard worker in his youth, becomes a smuggler and a leading figure of the underworld.",
-        "director": "Yash Chopra",
-        "genre": "Action, Crime, Drama",
-        "runtime": 174,
-        "rating": 8,
-        "cast": "Amitabh Bachchan, Shashi Kapoor, Nirupa Roy",
-        "imdb": "tt0072860",
-        "origin": "India",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/lx94BR9gILXSGptjaUSUPveBjJu.jpg"
-      },
-      "file": {
-        "size": 2689175469,
-        "name": "Deewaar (1975).mp4",
-        "container": "MP4",
-        "edition": "",
-        "audio": [
-          {
-            "format": "AAC",
-            "title": "",
-            "language": "hin",
-            "channels": 2,
-            "layout": "",
-            "default": true
-          }
-        ],
-        "width": 1420,
-        "height": 1080,
-        "resolution": "1080p",
-        "aspect": "1.31:1",
-        "formats": [
-          "SDR"
-        ],
-        "videoCodec": "H.264"
-      }
-    },
     "film-b3badc32d33589ac2186d20c": {
       "rev": "1795725002299-bb766fca-c83e-40c9-b24b-b8e5a01d47b6",
       "value": {
@@ -5342,6 +5193,58 @@
         "resolution": "1080p",
         "aspect": "1.85:1",
         "formats": [],
+        "videoCodec": "HEVC"
+      }
+    },
+    "film-bbacda6ed88c060d96464f1f": {
+      "rev": "1795885997778-d2b38807-8b60-498b-9c5c-5d6ad6fb5629",
+      "value": {
+        "title": "Whiplash",
+        "year": "2014",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMDFjOWFkYzktYzhhMC00NmYyLTkwY2EtYjViMDhmNzg0OGFkXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+        "description": "Nineteen-year-old Andrew Nieman wants to be the greatest jazz drummer in the world, in a league with Buddy Rich. This goal is despite not coming from a pedigree of greatest, musical or otherwise, with Jim, his high-school-teacher father, being a failed writer. Andrew is starting his first year at Shaffer Conservatory of Music, the best music school in the United States. At Shaffer, being the best means being accepted to study under Terence Fletcher and being asked to play in his studio band, which represents the school at jazz competitions. Based on their less than positive first meeting, Andrew is surprised that Fletcher asks him to join the band, albeit in the alternate drummer position which he is more than happy to do initially. Andrew quickly learns that Fletcher operates on fear and intimidation, never settling for what he considers less than the best each and every time. Being the best in Fletcher's mind does not only entail playing well, but knowing that you're playing well and if not what you're doing wrong. His modus operandi creates an atmosphere of fear and of every man or woman for him/herself within the band. Regardless, Andrew works hard to be the best. He has to figure out his life priorities and what he is willing to sacrifice to be the best. The other question becomes how much emotional abuse he will endure by Fletcher to reach that greatness, which he may believe he can only achieve with the avenues opened up by Fletcher.",
+        "director": "Damien Chazelle",
+        "genre": "Drama, Music",
+        "runtime": 106,
+        "rating": 8.5,
+        "cast": "Miles Teller, J.K. Simmons, Melissa Benoist",
+        "imdb": "tt2582802",
+        "origin": "United States",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg"
+      },
+      "file": {
+        "size": 16071326006,
+        "name": "Whiplash (2014).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "Dolby Digital Plus",
+            "title": "",
+            "language": "eng",
+            "channels": 8,
+            "layout": "7.1",
+            "default": true
+          },
+          {
+            "format": "Dolby Digital",
+            "title": "Commentary by Actor J.K. Simmons & Director/Writer Damien Chazelle",
+            "language": "eng",
+            "channels": 2,
+            "layout": "",
+            "default": false
+          }
+        ],
+        "width": 1920,
+        "height": 800,
+        "resolution": "1080p",
+        "aspect": "2.40:1",
+        "formats": [
+          "Dolby Vision",
+          "HDR10"
+        ],
         "videoCodec": "HEVC"
       }
     },
@@ -6876,47 +6779,6 @@
         "videoCodec": "H.264"
       }
     },
-    "film-e987f8576aa4df24ad654028": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": {
-        "title": "Wake Up Sid",
-        "year": "2009",
-        "poster": "https://m.media-amazon.com/images/M/MV5BNWRjZTZiNTMtZTkwNi00MDIxLTgyYjAtODE5Y2Y2ZGRiYjRlXkEyXkFqcGc@._V1_SX300.jpg",
-        "description": "In Mumbai, Sid Mehra is, in the words of his father, an arrogant, spoiled brat. He lives with a doting mother, subservient brother, and a father who covers his expenses and credit card bills. Sid takes his college finals then starts work at his father's business; he lasts less than a week before walking out. At a graduation party, he meets Aisha, newly arrived from Calcutta and set on becoming a writer. He shows her the city and helps her refurbish a rented flat. He asks if she'd like to progress from friend to something more, but she says no: he lacks ambition and isn't her type. Will her words, his exam results, a confrontation with his parents, and a break with his friends be enough to wake Sid up?",
-        "director": "Ayan Mukerji",
-        "genre": "Comedy, Drama, Romance",
-        "runtime": 138,
-        "rating": 7.6,
-        "cast": "Ranbir Kapoor, Konkona Sen Sharma, Supriya Pathak",
-        "imdb": "tt1324059",
-        "origin": "India",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/bYlQaqn0eZGtYjzPyKHDn2QXDVp.jpg"
-      },
-      "file": {
-        "size": 15040227910,
-        "name": "Wake Up Sid (2009).mkv",
-        "container": "MKV",
-        "edition": "",
-        "audio": [
-          {
-            "format": "DTS-HD MA",
-            "title": "",
-            "language": "hin",
-            "channels": 6,
-            "layout": "5.1",
-            "default": true
-          }
-        ],
-        "width": 1920,
-        "height": 816,
-        "resolution": "1080p",
-        "aspect": "2.35:1",
-        "formats": [],
-        "videoCodec": "H.264"
-      }
-    },
     "film-ebd11291d1a512d1661aa008": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": {
@@ -8237,8 +8099,8 @@
       "value": true
     },
     "film-0afd52026c05065f8487f268": {
-      "rev": "1795803790468-8951a5ac-49ba-4301-8117-f90bf48a5e3f",
-      "value": true
+      "rev": "1795879037304-5f5b0020-3db5-4e65-8dd2-87bc7a35eb46",
+      "value": false
     },
     "film-11c52afdef5dbc6348d4c0b1": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
@@ -8300,10 +8162,6 @@
       "rev": "1795266480166-ce14ee23-3ac8-404f-8061-6c506b928c60",
       "value": true
     },
-    "film-3d4687688a3f8a88c303ee3a": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": true
-    },
     "film-3fafbd9b6a6334df8c2da653": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": true
@@ -8350,10 +8208,6 @@
     },
     "film-7007c5b5bd1ed1b116419927": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": true
-    },
-    "film-7379faa9d1e199fb8b1ab3e8": {
-      "rev": "1795513122519-2b77bbf5-1835-4547-86b4-0728537a9386",
       "value": true
     },
     "film-75ae50f5b27c60c43187f28f": {
@@ -8404,10 +8258,6 @@
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": true
     },
-    "film-b32ddd8d75bfd7722d199532": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": true
-    },
     "film-b431f582b11221ba4bdbeb95": {
       "rev": "1795191380965-be9f40f4-d0fe-492a-aa46-38c246f30fe4",
       "value": false
@@ -8445,10 +8295,6 @@
       "value": true
     },
     "film-e6051e5fa3526f2b02a89ddc": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": true
-    },
-    "film-e987f8576aa4df24ad654028": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": true
     },
