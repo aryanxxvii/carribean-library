@@ -3685,6 +3685,47 @@
         "videoCodec": "H.264"
       }
     },
+    "film-7b1a54c9b349c5f4f718deff": {
+      "rev": "0000000000000-00000000-0000-4000-8000-000000000000",
+      "value": {
+        "title": "Touching the Void",
+        "year": "2003",
+        "poster": "",
+        "description": "",
+        "director": "",
+        "genre": "",
+        "runtime": 0,
+        "rating": 0,
+        "cast": "",
+        "imdb": "",
+        "origin": "",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/7c4vVXeI1m1wR4jGZHlR6GawgxH.jpg"
+      },
+      "file": {
+        "size": 18224359499,
+        "name": "Touching the Void (2003).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "DTS-HD HRA",
+            "title": "DTS-HRA 5.1",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": true
+          }
+        ],
+        "width": 1920,
+        "height": 1080,
+        "resolution": "1080p",
+        "aspect": "1.78:1",
+        "formats": [],
+        "videoCodec": "VC-1"
+      }
+    },
     "film-7c46f1e05a325310ac156a86": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": {
@@ -4134,6 +4175,57 @@
         "aspect": "2.39:1",
         "formats": [
           "HDR10"
+        ],
+        "videoCodec": "HEVC"
+      }
+    },
+    "film-8a4f5dee94b62b90d53a0eae": {
+      "rev": "1795878934054-614dbe69-211a-4830-8ec5-8710d60a69d2",
+      "value": {
+        "title": "Seven Years in Tibet",
+        "year": "1997",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTE3NGU1ZDAtN2Y2MC00Y2VkLThjMDUtMTQxMWVmYTY2ZmU4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+        "description": "After the deaths of 11 climbers, Austrian Heinrich Harrer (Brad Pitt) decides to add glory to his country and to the Austrian pride by climbing Nanga Parbat in British India, and leaves his expectant wife behind. An egoist and a loner, he does not get along with others on his team, but must bend to their wishes after bad weather threatens them. Then WWII breaks out and they are arrested and lodged in Dehra Dun's P.O.W. Camp. He attempts to break out several times in vain, but finally does succeed along with Peter Aufschnaiter (David Thewlis), and they end up in the holy city of Lhasa--a place forbidden to foreigners. They are provided food and shelter, and Peter ends up marrying tailor Pema Lhaki, while Heinrich befriends the Dalai Lama. They meet regularly; while he satiates the child's curiosity about the world, including Jack the Ripper and 'yellow hair'; he is exposed to the teachings of Lord Buddha, He even constructs a movie theater, while getting news of the end of the war, his divorce, and his son's refusal to communicate. But nothing will prepare him for the devastation about to descend when Communist China decides to attack, leading to the deaths of over 1 million Tibetans, the destruction of over 6000 monasteries, and betrayal from their very own people.",
+        "director": "Jean-Jacques Annaud",
+        "genre": "Adventure, Biography, Drama",
+        "runtime": 136,
+        "rating": 7.1,
+        "cast": "Brad Pitt, David Thewlis, BD Wong",
+        "imdb": "tt0120102",
+        "origin": "United States",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/athnSvS41TEHOSK2Ax0LAM0ulDp.jpg"
+      },
+      "file": {
+        "size": 7748139651,
+        "name": "Seven Years in Tibet (1997).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "Dolby Digital Plus",
+            "title": "Org NF DD+ 5.1 640Kbps ~ TombDoc",
+            "language": "hin",
+            "channels": 6,
+            "layout": "5.1",
+            "default": true
+          },
+          {
+            "format": "Dolby Digital Plus",
+            "title": "",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": false
+          }
+        ],
+        "width": 1920,
+        "height": 800,
+        "resolution": "1080p",
+        "aspect": "2.40:1",
+        "formats": [
+          "SDR"
         ],
         "videoCodec": "HEVC"
       }
@@ -5018,6 +5110,55 @@
         "height": 810,
         "resolution": "1080p",
         "aspect": "2.37:1",
+        "formats": [],
+        "videoCodec": "H.264"
+      }
+    },
+    "film-b41df4888ba36d48dc193ade": {
+      "rev": "1795878934054-f3f2006b-1316-4800-a3cc-52ec5fb523f0",
+      "value": {
+        "title": "Everest",
+        "year": "2015",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNDAzOTYxMTctY2ViNi00NDI3LTgwMGItY2FhN2JjZWE5MjRkXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+        "description": "On the morning of May 10, 1996, climbers from two commercial expeditions start their final ascent toward the summit of Mount Everest, the highest point on Earth. With little warning, a violent storm strikes the mountain, engulfing the adventurers in one of the fiercest blizzards ever encountered by man. Challenged by the harshest conditions imaginable, the teams must endure blistering winds and freezing temperatures in an epic battle to survive against nearly impossible odds.",
+        "director": "Baltasar Kormákur",
+        "genre": "Adventure, Biography, Drama",
+        "runtime": 121,
+        "rating": 7.1,
+        "cast": "Jason Clarke, Ang Phula Sherpa, Thomas M. Wright",
+        "imdb": "tt2719848",
+        "origin": "United Kingdom, Iceland, United States, Italy",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/P7d3lyBaYbAXVor6iB2avLvc4K.jpg"
+      },
+      "file": {
+        "size": 8227910456,
+        "name": "Everest (2015).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "DTS",
+            "title": "DTS@1536Kbps 6 chnls",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": true
+          },
+          {
+            "format": "Dolby Digital",
+            "title": "AC3@448Kbps 6 chnls",
+            "language": "tur",
+            "channels": 6,
+            "layout": "5.1",
+            "default": false
+          }
+        ],
+        "width": 1920,
+        "height": 804,
+        "resolution": "1080p",
+        "aspect": "2.39:1",
         "formats": [],
         "videoCodec": "H.264"
       }
@@ -8093,6 +8234,10 @@
     },
     "film-0a2e20908838d9d653b6e1bb": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
+      "value": true
+    },
+    "film-0afd52026c05065f8487f268": {
+      "rev": "1795803790468-8951a5ac-49ba-4301-8117-f90bf48a5e3f",
       "value": true
     },
     "film-11c52afdef5dbc6348d4c0b1": {
