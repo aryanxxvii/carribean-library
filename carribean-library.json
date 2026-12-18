@@ -50,47 +50,6 @@
         "videoCodec": "H.264"
       }
     },
-    "film-034d2e140a04bf28b14bb375": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": {
-        "title": "Kabir Singh",
-        "year": "2019",
-        "poster": "https://m.media-amazon.com/images/M/MV5BNjU5ZTljMDEtNzg5Ny00OTliLWI3NmYtOTE1ZDg3NTNkMDM0XkEyXkFqcGc@._V1_SX300.jpg",
-        "description": "This Sandeep Vanga directorial is a remake of the 2017 Telugu movie Arjun Reddy. The plot revolves around an alcoholic surgeon battling temper issues. Things get worse as he watches the love of his life marry another man. High on emotions coupled with impressive action the film promises an intense watch.",
-        "director": "Sandeep Reddy Vanga",
-        "genre": "Action, Drama, Romance",
-        "runtime": 173,
-        "rating": 7,
-        "cast": "Shahid Kapoor, Kiara Advani, Nikita Dutta",
-        "imdb": "tt8983202",
-        "origin": "India",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/yFwn006ETsYVykpI8OKocgY0Bi3.jpg"
-      },
-      "file": {
-        "size": 6499817665,
-        "name": "Kabir Singh (2019).mkv",
-        "container": "MKV",
-        "edition": "",
-        "audio": [
-          {
-            "format": "Dolby Digital Plus",
-            "title": "",
-            "language": "",
-            "channels": 6,
-            "layout": "5.1",
-            "default": true
-          }
-        ],
-        "width": 1920,
-        "height": 1080,
-        "resolution": "1080p",
-        "aspect": "1.78:1",
-        "formats": [],
-        "videoCodec": "H.264"
-      }
-    },
     "film-0369b11eaf418ae5e5cb0b2b": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": {
@@ -141,21 +100,22 @@
       }
     },
     "film-063543358f5e4efd85f69263": {
-      "rev": "0000000000000-00000000-0000-4000-8000-000000000000",
+      "rev": "1797482167151-fc3a57fa-db1a-4427-bb3c-3283fb3528e5",
       "value": {
-        "title": "Ramayana Rise Of A Legend",
+        "title": "Ramayana",
         "year": "2026",
-        "poster": "",
-        "description": "",
-        "director": "",
-        "genre": "",
-        "runtime": 0,
+        "poster": "https://m.media-amazon.com/images/M/MV5BMzljMTFkYTktMjQ0MC00NjFhLWFmOTEtOTMyZmVhNTBmYTMzXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+        "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+        "director": "Nitesh Tiwari",
+        "genre": "Action, Adventure, Drama",
+        "runtime": 195,
         "rating": 0,
-        "cast": "",
-        "imdb": "",
-        "origin": "",
+        "cast": "Ranbir Kapoor, Yash, Sai Pallavi",
+        "imdb": "tt27988879",
+        "origin": "India",
         "mood": "",
-        "catalogued": true
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg"
       },
       "file": {
         "size": 25696638291,
@@ -801,49 +761,6 @@
         "videoCodec": "HEVC"
       }
     },
-    "film-1f28f804779fe76902fadd9a": {
-      "rev": "1795894144215-9036ddd4-c420-4c31-8a75-b941361bef70",
-      "value": {
-        "title": "M.S. Dhoni: The Untold Story",
-        "year": "2016",
-        "poster": "https://m.media-amazon.com/images/M/MV5BM2UwZTNkMmItYmYzOS00MTk3LTg3NDgtNzg5ZjYxNTIzNzY4XkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg",
-        "backdrop": "https://image.tmdb.org/t/p/w1280/oQCrHuAqqQCJ5H2gvAbsXd0T4Sw.jpg",
-        "description": "Mahendra Singh Dhoni is a goalkeeper in school football team. Bannerjee a school cricket coach asks him to join his cricket team and practice daily with him for two hours time passes and he becomes a big state-level cricketer, but for a long time luck doesn't favor him to become a member of the Indian Cricket team. Dhoni takes a job in Indian Railways as a ticket-checker and plays cricket for the railways; after four years he gets selected for the Indian Cricket team and turns out to be one of the best cricketing captains in the history of Indian Cricket.",
-        "director": "Neeraj Pandey",
-        "genre": "Biography, Drama, Sport",
-        "runtime": 184,
-        "rating": 8,
-        "cast": "Sushant Singh Rajput, Kiara Advani, Disha Patani",
-        "imdb": "tt4169250",
-        "origin": "India",
-        "mood": "",
-        "catalogued": true
-      },
-      "file": {
-        "size": 13206995728,
-        "name": "M.S. Dhoni The Untold Story (2016).mkv",
-        "container": "MKV",
-        "edition": "",
-        "audio": [
-          {
-            "format": "Dolby Digital Plus",
-            "title": "",
-            "language": "hin",
-            "channels": 6,
-            "layout": "5.1",
-            "default": true
-          }
-        ],
-        "width": 1920,
-        "height": 1080,
-        "resolution": "1080p",
-        "aspect": "1.78:1",
-        "formats": [
-          "SDR"
-        ],
-        "videoCodec": "H.264"
-      }
-    },
     "film-22d3b294d734b42a66b3c6cf": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": {
@@ -1018,47 +935,6 @@
           "SDR"
         ],
         "videoCodec": "HEVC"
-      }
-    },
-    "film-2761a30d4e070a2491e18289": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": {
-        "title": "The Lobster",
-        "year": "2015",
-        "poster": "https://m.media-amazon.com/images/M/MV5BNDQ1NDE5NzQ1NF5BMl5BanBnXkFtZTgwNzA5OTM2NTE@._V1_SX300.jpg",
-        "description": "A love story set in a dystopian near future where single people are arrested and transferred to a creepy hotel. There they are obliged to find a matching mate in 45 days. If they fail, they are transformed into an animal and released into the woods.",
-        "director": "Yorgos Lanthimos",
-        "genre": "Drama, Romance, Sci-Fi",
-        "runtime": 119,
-        "rating": 7.1,
-        "cast": "Colin Farrell, Rachel Weisz, Jessica Barden",
-        "imdb": "tt3464902",
-        "origin": "Ireland, United Kingdom, Greece, France, Netherlands, Belgium, United States",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/s48CvFbWoWHhSPgz2wW9Rffw04q.jpg"
-      },
-      "file": {
-        "size": 3088570164,
-        "name": "The Lobster (2015).mkv",
-        "container": "MKV",
-        "edition": "",
-        "audio": [
-          {
-            "format": "DTS",
-            "title": "",
-            "language": "eng",
-            "channels": 6,
-            "layout": "5.1",
-            "default": true
-          }
-        ],
-        "width": 1920,
-        "height": 1040,
-        "resolution": "1080p",
-        "aspect": "1.85:1",
-        "formats": [],
-        "videoCodec": "H.264"
       }
     },
     "film-28ee90f3098d6ec5a6e33d3a": {
@@ -1334,49 +1210,6 @@
         "resolution": "1080p",
         "aspect": "1.85:1",
         "formats": [],
-        "videoCodec": "H.264"
-      }
-    },
-    "film-2d658ed7f49a1fe1b07267d6": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": {
-        "title": "The Favourite",
-        "year": "2018",
-        "poster": "https://m.media-amazon.com/images/M/MV5BMTg1NzQwMDQxNV5BMl5BanBnXkFtZTgwNDg2NDYyNjM@._V1_SX300.jpg",
-        "description": "Early 18th century. England is at war with the French. Nevertheless, duck racing and pineapple eating are thriving. A frail Queen Anne (Olivia Colman) occupies the throne and her close friend Lady Sarah (Rachel Weisz) governs the country in her stead while tending to Anne's ill health and mercurial temper. When a new servant Abigail (Emma Stone) arrives, her charm endears her to Sarah. Sarah takes Abigail under her wing and Abigail sees a chance at a return to her aristocratic roots. As the politics of war become quite time consuming for Sarah, Abigail steps into the breach to fill in as the Queen's companion. Their burgeoning friendship gives her a chance to fulfill her ambitions and she will not let woman, man, politics or rabbit stand in her way.",
-        "director": "Yorgos Lanthimos",
-        "genre": "Biography, Comedy, Drama",
-        "runtime": 119,
-        "rating": 7.5,
-        "cast": "Olivia Colman, Emma Stone, Rachel Weisz",
-        "imdb": "tt5083738",
-        "origin": "Ireland, United Kingdom, United States",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/iSskYDN193CJfTbSpFfscSwZ9Sx.jpg"
-      },
-      "file": {
-        "size": 5040332464,
-        "name": "The Favourite (2019).mkv",
-        "container": "MKV",
-        "edition": "",
-        "audio": [
-          {
-            "format": "Dolby Digital",
-            "title": "",
-            "language": "eng",
-            "channels": 6,
-            "layout": "5.1",
-            "default": true
-          }
-        ],
-        "width": 1920,
-        "height": 1038,
-        "resolution": "1080p",
-        "aspect": "1.85:1",
-        "formats": [
-          "SDR"
-        ],
         "videoCodec": "H.264"
       }
     },
@@ -4898,47 +4731,6 @@
         "videoCodec": "HEVC"
       }
     },
-    "film-acc237c66dc28e0ed988e954": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": {
-        "title": "Rockstar",
-        "year": "2011",
-        "poster": "https://m.media-amazon.com/images/M/MV5BOTc3NzAxMjg4M15BMl5BanBnXkFtZTcwMDc2ODQwNw@@._V1_SX300.jpg",
-        "description": "The film follows Janardhan Jhakar in a series of flashbacks and flash forwards, how the small collage boy became an international rock sensation \"Jordan\". To chase his dreams of a rockstar, the wanna-be singer his counseled that music and feelings only come with pain. In the process of which, he meets Heer, a tough on the outside and popular college girl, the both become friends, and as time passes by his dreams of music fade away as they spend time together. When heer moves away, Janardhan is thrown out of his house because of family misunderstandings. As he bides his time at a local mosque, his passion for music comes back to life. He is soon signed by a record label, where he makes more enemies than friends, his tour takes him to Prague, where he is reunited with a married Heer. Things go awry when the two share an intimate moment, and Jordan his deported to India on trespassing charges filed by Heer's husband. Now an angry painful and lonely JORDAN embarks on his journey to become a ROCKSTAR",
-        "director": "Imtiaz Ali",
-        "genre": "Drama, Music, Romance",
-        "runtime": 159,
-        "rating": 7.8,
-        "cast": "Ranbir Kapoor, Nargis Fakhri, Shammi Kapoor",
-        "imdb": "tt1839596",
-        "origin": "India",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/3UseBwzKsUmMN37XcahJSVYRWkf.jpg"
-      },
-      "file": {
-        "size": 14990762371,
-        "name": "Rockstar (2011).mkv",
-        "container": "MKV",
-        "edition": "",
-        "audio": [
-          {
-            "format": "DTS-HD MA",
-            "title": "mkvCinemas",
-            "language": "hin",
-            "channels": 6,
-            "layout": "5.1",
-            "default": true
-          }
-        ],
-        "width": 1920,
-        "height": 816,
-        "resolution": "1080p",
-        "aspect": "2.35:1",
-        "formats": [],
-        "videoCodec": "H.264"
-      }
-    },
     "film-b16fa9ceec9087fa9fe1d134": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": {
@@ -5145,47 +4937,6 @@
         "formats": [
           "SDR"
         ],
-        "videoCodec": "H.264"
-      }
-    },
-    "film-b7afc3f72af434021a8a6ae8": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": {
-        "title": "Alps",
-        "year": "2011",
-        "poster": "https://m.media-amazon.com/images/M/MV5BMjI3NTk4ODI0M15BMl5BanBnXkFtZTcwNzE1Mzg4Nw@@._V1_SX300.jpg",
-        "description": "A night nurse in a hospital provides special services to families who have recently lost their loved ones. She is a member of a group called the Alps, whose members offer, for a fee, to play recently deceased during visits of their grieving relatives.",
-        "director": "Yorgos Lanthimos",
-        "genre": "Drama",
-        "runtime": 93,
-        "rating": 6.3,
-        "cast": "Stavros Psyllakis, Aris Servetalis, Johnny Vekris",
-        "imdb": "tt1859446",
-        "origin": "Greece, France, Canada, United States",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/yfTo3luM4pcfb8KYXJsbyLLs39i.jpg"
-      },
-      "file": {
-        "size": 1782776359,
-        "name": "Alps (2011).mp4",
-        "container": "MP4",
-        "edition": "",
-        "audio": [
-          {
-            "format": "AAC",
-            "title": "",
-            "language": "und",
-            "channels": 6,
-            "layout": "5.1",
-            "default": true
-          }
-        ],
-        "width": 1920,
-        "height": 816,
-        "resolution": "1080p",
-        "aspect": "2.35:1",
-        "formats": [],
         "videoCodec": "H.264"
       }
     },
@@ -6337,47 +6088,6 @@
         "videoCodec": "HEVC"
       }
     },
-    "film-d59ef04dd070af336cb3afea": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": {
-        "title": "The Killing of a Sacred Deer",
-        "year": "2017",
-        "poster": "https://m.media-amazon.com/images/M/MV5BMjU4NDcwOTA2NF5BMl5BanBnXkFtZTgwMjE2OTg4MzI@._V1_SX300.jpg",
-        "description": "After the untimely death of 16-year-old Martin's father on the operating table, little by little, a deep and empathetic bond begins to form between him and the respected cardiothoracic surgeon, Dr Steven Murphy. At first, expensive gifts and then an invitation for dinner will soon earn the orphaned teenager the approval of Dr Steven's perfect family, even though right from the start, a vague, yet unnerving feeling overshadows Martin's honest intent. And then, unexpectedly, the idyllic family is smote by a fierce and pitiless punishment, while at the same time, everything will start falling apart as the innocents have to suffer. In the end, as the sins of one burden the entire family, only an unimaginable and unendurable decision that demands a pure sacrifice can purge the soul. But to find catharsis, one must first admit the sin.",
-        "director": "Yorgos Lanthimos",
-        "genre": "Drama, Horror, Mystery",
-        "runtime": 121,
-        "rating": 7,
-        "cast": "Barry G. Bernson, Herb Caillouet, Bill Camp",
-        "imdb": "tt5715874",
-        "origin": "Ireland, United Kingdom, United States",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/kJwQXgAk440l2vZOspUJee6inim.jpg"
-      },
-      "file": {
-        "size": 1980047388,
-        "name": "The Killing of a Sacred Deer (2017).mp4",
-        "container": "MP4",
-        "edition": "",
-        "audio": [
-          {
-            "format": "AAC",
-            "title": "",
-            "language": "und",
-            "channels": 2,
-            "layout": "",
-            "default": true
-          }
-        ],
-        "width": 1920,
-        "height": 1024,
-        "resolution": "1080p",
-        "aspect": "1.88:1",
-        "formats": [],
-        "videoCodec": "H.264"
-      }
-    },
     "film-d6c8a982151ad0f6a2af840c": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": {
@@ -6437,45 +6147,55 @@
         "videoCodec": "HEVC"
       }
     },
-    "film-dd667f4a81159d38109f2cd7": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
+    "film-d760e55d230f04626262930d": {
+      "rev": "1797583668477-b70119da-e2fb-48bc-a5ae-ef5265d74139",
       "value": {
-        "title": "Dogtooth",
-        "year": "2009",
-        "poster": "https://m.media-amazon.com/images/M/MV5BMjIyOTkyMDE5N15BMl5BanBnXkFtZTcwNjIwNzQwMw@@._V1_SX300.jpg",
-        "description": "Kept on a short leash through a volatile mixture of indoctrination, misinformation and fear, three grown-up siblings--two sisters and one brother--find themselves confined to their lavish, isolated villa. As a result, holed up in their beautiful, high-walled prison, the siblings rely on their cold, manipulative parents to learn about the ways of the world, taking reality-defying lessons from instructional cassette tapes. And, as the cruel patriarch and his frigid wife deliberately keep their unsuspecting, submissive children in the dark, freedom is nothing but a word. Then, a bad influence in the shape of security guard Christina enters the equation, and suddenly, sweet, baffling temptation threatens years of meticulous mind-programming. Is the grass greener on the other side of the fence? With this in mind, how can an ordinary dogtooth stand in the way of happiness?",
-        "director": "Yorgos Lanthimos",
-        "genre": "Drama, Thriller",
-        "runtime": 97,
-        "rating": 7.1,
-        "cast": "Christos Stergioglou, Michele Valley, Angeliki Papoulia",
-        "imdb": "tt1379182",
-        "origin": "Greece",
+        "title": "The Odyssey",
+        "year": "2026",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNTcyNmJlZmQtNDUwYy00NDBjLTg1NGQtYTY2Y2UxMWM3NmI1XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+        "description": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way.",
+        "director": "Christopher Nolan",
+        "genre": "Action, Adventure, Drama",
+        "runtime": 172,
+        "rating": 8.4,
+        "cast": "Matt Damon, Tom Holland, Anne Hathaway",
+        "imdb": "tt33764258",
+        "origin": "United Kingdom, United States, Canada, New Zealand, Iceland",
         "mood": "",
         "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/hiSC94dJJbF4YxgUpMFrQYTKdaT.jpg"
+        "backdrop": "https://image.tmdb.org/t/p/w1280/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg"
       },
       "file": {
-        "size": 9391397096,
-        "name": "Dogtooth (2009).mkv",
+        "size": 30765780646,
+        "name": "The Odyssey (2026).mkv",
         "container": "MKV",
         "edition": "",
         "audio": [
           {
-            "format": "DTS",
-            "title": "",
-            "language": "gre",
+            "format": "DTS-HD MA",
+            "title": "DTS-HD Master Audio.5.1",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": true
+          },
+          {
+            "format": "Dolby Digital Plus",
+            "title": "Dolby Digital Plus.5.1 @ 768 kb/s",
+            "language": "eng",
             "channels": 6,
             "layout": "5.1",
             "default": true
           }
         ],
-        "width": 1920,
-        "height": 816,
-        "resolution": "1080p",
-        "aspect": "2.35:1",
-        "formats": [],
-        "videoCodec": "H.264"
+        "width": 3840,
+        "height": 2160,
+        "resolution": "4K",
+        "aspect": "1.78:1",
+        "formats": [
+          "HDR10"
+        ],
+        "videoCodec": "HEVC"
       }
     },
     "film-e0e22d7582494a72006c84fa": {
@@ -8040,49 +7760,6 @@
         "videoCodec": "H.264"
       }
     },
-    "film-fbe858fc42d71a275223c12e": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": {
-        "title": "Nimic",
-        "year": "2019",
-        "poster": "https://m.media-amazon.com/images/M/MV5BYWZkY2ZiZWEtMjIyYS00OWI2LTkyMWYtZjBhZGUxNzk0NmY3XkEyXkFqcGc@._V1_SX300.jpg",
-        "description": "A professional cellist has an encounter with a stranger on the subway, which has unexpected and far-reaching ramifications on his life.",
-        "director": "Yorgos Lanthimos",
-        "genre": "Short, Drama, Fantasy",
-        "runtime": 12,
-        "rating": 6.5,
-        "cast": "Matt Dillon, Daphné Patakia, Susan Elle",
-        "imdb": "tt10651850",
-        "origin": "Germany, United States, United Kingdom",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/2mJBGDwpqLQcViV2paaeS8h8JDc.jpg"
-      },
-      "file": {
-        "size": 716657675,
-        "name": "Nimic (2019).mkv",
-        "container": "MKV",
-        "edition": "",
-        "audio": [
-          {
-            "format": "Dolby Digital Plus",
-            "title": "",
-            "language": "eng",
-            "channels": 2,
-            "layout": "",
-            "default": true
-          }
-        ],
-        "width": 1920,
-        "height": 1040,
-        "resolution": "1080p",
-        "aspect": "1.85:1",
-        "formats": [
-          "SDR"
-        ],
-        "videoCodec": "H.264"
-      }
-    },
     "film-fecd964f60dec26e71e94d30": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": {
@@ -8169,10 +7846,6 @@
     }
   },
   "watched": {
-    "film-034d2e140a04bf28b14bb375": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": true
-    },
     "film-0369b11eaf418ae5e5cb0b2b": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": true
@@ -8214,10 +7887,6 @@
       "value": true
     },
     "film-294bf38996bad66928ee12d0": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": true
-    },
-    "film-2d658ed7f49a1fe1b07267d6": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": true
     },
@@ -8330,10 +7999,6 @@
       "value": true
     },
     "film-aaa79ed06c7c2a134c5fa8fa": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": true
-    },
-    "film-acc237c66dc28e0ed988e954": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": true
     },
