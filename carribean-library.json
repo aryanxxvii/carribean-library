@@ -2814,6 +2814,49 @@
         "videoCodec": "HEVC"
       }
     },
+    "film-5327bba9f8ff297fdc9f4154": {
+      "rev": "1797866681956-52b27794-27ed-49f2-b253-09a9bfb66788",
+      "value": {
+        "title": "Dune",
+        "year": "2021",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNWIyNmU5MGYtZDZmNi00ZjAwLWJlYjgtZTc0ZGIxMDE4ZGYwXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+        "description": "A mythic and emotionally charged hero's journey, \"Dune\" tells the story of Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, who must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence-a commodity capable of unlocking humanity's greatest potential-only those who can conquer their fear will survive.",
+        "director": "Denis Villeneuve",
+        "genre": "Action, Adventure, Drama",
+        "runtime": 155,
+        "rating": 8,
+        "cast": "Timothée Chalamet, Rebecca Ferguson, Zendaya",
+        "imdb": "tt1160419",
+        "origin": "Canada, United States",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/qVgZu5BTx6pu4owCvVOm4zjTfOi.jpg"
+      },
+      "file": {
+        "size": 21820144199,
+        "name": "Dune (2021).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "Dolby Atmos · Dolby Digital Plus",
+            "title": "English",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": false
+          }
+        ],
+        "width": 3840,
+        "height": 2160,
+        "resolution": "4K",
+        "aspect": "1.78:1",
+        "formats": [
+          "HDR10"
+        ],
+        "videoCodec": "HEVC"
+      }
+    },
     "film-534e4aca39f8c1bd831833b8": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": {
@@ -4739,6 +4782,57 @@
         "videoCodec": "HEVC"
       }
     },
+    "film-9c8b765503680be09d9c7d8b": {
+      "rev": "1797866681956-b49b4c57-6264-4915-b6b2-157f7fc92518",
+      "value": {
+        "title": "Mission: Impossible - The Final Reckoning",
+        "year": "2025",
+        "poster": "https://m.media-amazon.com/images/M/MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+        "description": "Ethan Hunt and the IMF team continue their search for the terrifying AI known as the Entity - which has infiltrated intelligence networks all over the globe - with the world's governments and a mysterious ghost from Ethan's past on their trail. Joined by new allies and armed with the means to shut the Entity down for good, Hunt is in a race against time to prevent the world as we know it from changing forever.",
+        "director": "Christopher McQuarrie",
+        "genre": "Action, Adventure, Thriller",
+        "runtime": 169,
+        "rating": 7.1,
+        "cast": "Tom Cruise, Hayley Atwell, Ving Rhames",
+        "imdb": "tt9603208",
+        "origin": "United States, Norway, Canada",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/538U9snNc2fpnOmYXAPUh3zn31H.jpg"
+      },
+      "file": {
+        "size": 20695497005,
+        "name": "Mission Impossible The Final Reckoning (2025).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "Dolby Digital Plus",
+            "title": "",
+            "language": "ita",
+            "channels": 6,
+            "layout": "5.1",
+            "default": true
+          },
+          {
+            "format": "Dolby Digital Plus",
+            "title": "",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": false
+          }
+        ],
+        "width": 3840,
+        "height": 2080,
+        "resolution": "4K",
+        "aspect": "1.85:1",
+        "formats": [
+          "SDR"
+        ],
+        "videoCodec": "HEVC"
+      }
+    },
     "film-9ec8ff193bf6cdf7cf89c4d4": {
       "rev": "1795543044638-da68938b-5981-47d9-8cc9-416cb750e4f1",
       "value": {
@@ -6414,6 +6508,47 @@
         "formats": [
           "SDR"
         ],
+        "videoCodec": "HEVC"
+      }
+    },
+    "film-d1256cccac8bed67ec1b57e8": {
+      "rev": "1797866681956-dae260d5-0845-41d1-b3e3-e77c5e6eda91",
+      "value": {
+        "title": "Jurassic Park",
+        "year": "1993",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMjM2MDgxMDg0Nl5BMl5BanBnXkFtZTgwNTM2OTM5NDE@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+        "description": "On a remote island, a wealthy entrepreneur secretly creates a theme park featuring living dinosaurs drawn from prehistoric DNA. Before opening the attraction to the public, he invites a top paleontologist, a paleobotanist, a mathematician/theorist, and his two eager grandchildren to experience the park -- and help calm anxious investors. However, their park visit is anything but tranquil as the park's security system breaks down, the prehistoric creatures break out, and the excitement builds to surprising results.",
+        "director": "Steven Spielberg",
+        "genre": "Adventure, Sci-Fi",
+        "runtime": 127,
+        "rating": 8.2,
+        "cast": "Sam Neill, Laura Dern, Jeff Goldblum",
+        "imdb": "tt0107290",
+        "origin": "United States",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/f082quUW2kAtZXFZVGEfhwacZoG.jpg"
+      },
+      "file": {
+        "size": 9229952069,
+        "name": "Jurassic Park (1993).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "AAC",
+            "title": "",
+            "language": "eng",
+            "channels": 8,
+            "layout": "7.1",
+            "default": true
+          }
+        ],
+        "width": 1920,
+        "height": 1040,
+        "resolution": "1080p",
+        "aspect": "1.85:1",
+        "formats": [],
         "videoCodec": "HEVC"
       }
     },
