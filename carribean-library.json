@@ -5487,22 +5487,22 @@
       }
     },
     "film-bcf8a60d4c0c8670f01e2ac5": {
-      "rev": "0000000000000-00000000-0000-4000-8000-000000000000",
+      "rev": "1797859211365-56db7b6b-31be-47df-904f-22f1478e9e00",
       "value": {
         "title": "Chungking Express",
-        "year": "1994",
-        "poster": "",
-        "description": "",
-        "director": "",
-        "genre": "",
-        "runtime": 0,
-        "rating": 0,
-        "cast": "",
-        "imdb": "",
-        "origin": "",
+        "year": "1996",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNDQ4ZmYxODctZDVlZC00OTcxLWJjOGItZjRlMzk4MDA1Yjg1XkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/8e6avmXiqurj5LHkmdHBq6rc5jm.jpg",
+        "description": "Wong Kar-Wai's movie about two love-struck cops is filmed in impressionistic splashes of motion and color. The first half deals with Cop 223, who has broken up with his girlfriend of five years. He purchases a tin of pineapples with an expiration date of May 1 each day for a month. By the end of that time, he feels that he will either be rejoined with his love or that it too will have expired forever. The second half shows Cop 663 dealing with his breakup with his flight attendant girlfriend. He talks to his apartment furnishings until he meets a new girl at a local lunch counter.",
+        "director": "Wong Kar-Wai",
+        "genre": "Comedy, Crime, Drama",
+        "runtime": 102,
+        "rating": 7.9,
+        "cast": "Brigitte Lin, Takeshi Kaneshiro, Tony Leung Chiu-wai",
+        "imdb": "tt0109424",
+        "origin": "Hong Kong",
         "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/8e6avmXiqurj5LHkmdHBq6rc5jm.jpg"
+        "catalogued": true
       },
       "file": {
         "size": 5975786796,
