@@ -4320,6 +4320,50 @@
         "videoCodec": "HEVC"
       }
     },
+    "film-8668d65b26f10c881b8fb64b": {
+      "rev": "1797870318233-738b0cf5-98fa-407b-b8c0-d72a57a719a1",
+      "value": {
+        "title": "Dune: Part Two",
+        "year": "2024",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+        "description": "Paul Atreides unites with Chani and the Fremen while on a warpath of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, he endeavors to prevent a terrible future only he can foresee.",
+        "director": "Denis Villeneuve",
+        "genre": "Action, Adventure, Drama",
+        "runtime": 166,
+        "rating": 8.4,
+        "cast": "Timothée Chalamet, Zendaya, Rebecca Ferguson",
+        "imdb": "tt15239678",
+        "origin": "United States, Canada, United Arab Emirates, Hungary, Italy, New Zealand, Jordan",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://raw.githubusercontent.com/aryanxxvii/carribean-desktop/main/public/art/backdrops/tt15239678.jpg"
+      },
+      "file": {
+        "size": 31418995949,
+        "name": "Dune Part Two (2024).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "Dolby Atmos · Dolby Digital Plus",
+            "title": "",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": true
+          }
+        ],
+        "width": 3840,
+        "height": 1606,
+        "resolution": "4K",
+        "aspect": "2.39:1",
+        "formats": [
+          "Dolby Vision",
+          "HDR10"
+        ],
+        "videoCodec": "HEVC"
+      }
+    },
     "film-89bba35930822b19b048826b": {
       "rev": "1795542999192-ac2b2966-ea1b-4bf4-97c4-9dcbfff97fde",
       "value": {
