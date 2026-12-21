@@ -455,11 +455,28 @@
         "backdrop": "https://image.tmdb.org/t/p/w1280/4V1yIoAKPMRQwGBaSses8Bp2nsi.jpg"
       },
       "file": {
-        "size": 14451675136,
+        "size": 14451673930,
         "name": "Edge of Tomorrow (2014).mkv",
         "container": "MKV",
         "edition": "",
-        "audio": []
+        "audio": [
+          {
+            "format": "AAC",
+            "title": "",
+            "language": "eng",
+            "channels": 8,
+            "layout": "7.1",
+            "default": true
+          }
+        ],
+        "width": 3840,
+        "height": 1600,
+        "resolution": "4K",
+        "aspect": "2.40:1",
+        "formats": [
+          "HDR10"
+        ],
+        "videoCodec": "HEVC"
       }
     },
     "film-12582589ee36c4226b692a6a": {
@@ -2673,21 +2690,22 @@
       }
     },
     "film-4e889cabf57cc0f462c45b73": {
-      "rev": "0000000000000-00000000-0000-4000-8000-000000000000",
+      "rev": "1797860200278-97d85ae9-101a-4fcb-9175-471407cb50b6",
       "value": {
         "title": "Society of the Snow",
         "year": "2023",
-        "poster": "",
-        "description": "",
-        "director": "",
-        "genre": "",
-        "runtime": 0,
-        "rating": 0,
-        "cast": "",
-        "imdb": "",
-        "origin": "",
+        "poster": "https://m.media-amazon.com/images/M/MV5BODM1MWQ1MWUtMDM1ZS00ZjI3LTg4ZTMtNmI1ZDAwNmE4MTNiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+        "description": "In 1972, the Uruguayan Air Force Flight 571, chartered to fly a rugby team to Chile, catastrophically crashes on a glacier in the heart of the Andes. Only 16 of the 40 passengers survived the crash, and finding themselves in one of the world's toughest environments, they are forced to resort to extreme measures to stay alive.",
+        "director": "J.A. Bayona",
+        "genre": "Adventure, Biography, Drama",
+        "runtime": 144,
+        "rating": 7.8,
+        "cast": "Enzo Vogrincic, Agustín Pardella, Matías Recalt",
+        "imdb": "tt16277242",
+        "origin": "Spain",
         "mood": "",
-        "catalogued": true
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/md848EEPm3dHZOqwGxxTVwH2vu5.jpg"
       },
       "file": {
         "size": 7395970695,
@@ -3152,6 +3170,55 @@
         "videoCodec": "H.264"
       }
     },
+    "film-5c1ee98dbb7432ee0c53d925": {
+      "rev": "1797860200276-0a447310-c3da-4692-aedf-ece8dbd356bf",
+      "value": {
+        "title": "District 9",
+        "year": "2009",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTM4OTI1OTM5NF5BMl5BanBnXkFtZTcwMzk5MTU1Mg@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+        "description": "In 1982, a massive star ship bearing a bedraggled alien population, nicknamed \"The Prawns,\" appeared over Johannesburg, South Africa. Twenty-eight years later, the initial welcome by the human population has faded. The refugee camp where the aliens were located has deteriorated into a militarized ghetto called District 9, where they are confined and exploited in squalor. In 2010, the munitions corporation, Multi-National United, is contracted to forcibly evict the population with operative Wikus van der Merwe in charge. In this operation, Wikus is exposed to a strange alien chemical and must rely on the help of his only two new 'Prawn' friends.",
+        "director": "Neill Blomkamp",
+        "genre": "Action, Sci-Fi, Thriller",
+        "runtime": 112,
+        "rating": 7.9,
+        "cast": "Sharlto Copley, David James, Jason Cope",
+        "imdb": "tt1136608",
+        "origin": "South Africa, United States, New Zealand, Canada",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/jhM3wgWUrrOkz9r4xwV5cV5RhI4.jpg"
+      },
+      "file": {
+        "size": 4859755064,
+        "name": "District 9 (2009).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "AAC",
+            "title": "",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": true
+          },
+          {
+            "format": "AAC",
+            "title": "",
+            "language": "eng",
+            "channels": 2,
+            "layout": "",
+            "default": false
+          }
+        ],
+        "width": 1920,
+        "height": 1032,
+        "resolution": "1080p",
+        "aspect": "1.86:1",
+        "formats": [],
+        "videoCodec": "HEVC"
+      }
+    },
     "film-5e7cfca49601a78631a6f7db": {
       "rev": "1797833123039-47697072-e279-4696-af75-d70be871640c",
       "value": {
@@ -3500,22 +3567,22 @@
       }
     },
     "film-7007c5b5bd1ed1b116419927": {
-      "rev": "0000000000000-00000000-0000-4000-8000-000000000000",
+      "rev": "1797860200278-947cef7d-279e-4738-993c-e55ccca4b319",
       "value": {
         "title": "1917",
         "year": "2019",
-        "poster": "",
-        "description": "",
-        "director": "",
-        "genre": "",
-        "runtime": 0,
-        "rating": 0,
-        "cast": "",
-        "imdb": "",
-        "origin": "",
+        "poster": "https://m.media-amazon.com/images/M/MV5BYzkxZjg2NDQtMGVjMy00NWZkLTk0ZDEtZWE3NDYwYjAyMTg1XkEyXkFqcGc@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+        "backdrop": "https://raw.githubusercontent.com/aryanxxvii/carribean-desktop/main/public/art/backdrops/tt8579674.jpg",
+        "description": "April 1917, the Western Front. Two British soldiers are sent to deliver an urgent message to an isolated regiment. If the message is not received in time the regiment will walk into a trap and be massacred. To get to the regiment they will need to cross through enemy territory. Time is of the essence and the journey will be fraught with danger.",
+        "director": "Sam Mendes",
+        "genre": "Drama, War",
+        "runtime": 119,
+        "rating": 8.2,
+        "cast": "Dean-Charles Chapman, George MacKay, Daniel Mays",
+        "imdb": "tt8579674",
+        "origin": "United Kingdom, India, Spain, South Korea, United States",
         "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/2lBOQK06tltt8SQaswgb8d657Mv.jpg"
+        "catalogued": true
       },
       "file": {
         "size": 17725004595,
@@ -3918,6 +3985,65 @@
           "SDR"
         ],
         "videoCodec": "H.264"
+      }
+    },
+    "film-7a4f6994d2f76cdb4e16afe2": {
+      "rev": "1797860200277-a60ee331-58db-4e58-bb20-8a7996e1ff79",
+      "value": {
+        "title": "Mission: Impossible - Dead Reckoning Part One",
+        "year": "2023",
+        "poster": "https://m.media-amazon.com/images/M/MV5BN2U4OTdmM2QtZTkxYy00ZmQyLTg2N2UtMDdmMGJmNDhlZDU1XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+        "description": "Ethan Hunt and the IMF team must track down a terrifying new weapon that threatens all of humanity if it falls into the wrong hands. With control of the future and the fate of the world at stake, a deadly race around the globe begins. Confronted by a mysterious, all-powerful enemy, Ethan is forced to consider that nothing can matter more than the mission -- not even the lives of those he cares about most.",
+        "director": "Christopher McQuarrie",
+        "genre": "Action, Adventure, Thriller",
+        "runtime": 163,
+        "rating": 7.6,
+        "cast": "Tom Cruise, Hayley Atwell, Ving Rhames",
+        "imdb": "tt9603212",
+        "origin": "United States",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/628Dep6AxEtDxjZoGP78TsOxYbK.jpg"
+      },
+      "file": {
+        "size": 18809823651,
+        "name": "Mission Impossible - Dead Reckoning Part One (2023).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "AAC",
+            "title": "",
+            "language": "eng",
+            "channels": 8,
+            "layout": "7.1",
+            "default": true
+          },
+          {
+            "format": "AAC",
+            "title": "Commentary",
+            "language": "eng",
+            "channels": 2,
+            "layout": "",
+            "default": false
+          },
+          {
+            "format": "AAC",
+            "title": "Isolated Score",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": false
+          }
+        ],
+        "width": 3840,
+        "height": 1608,
+        "resolution": "4K",
+        "aspect": "2.39:1",
+        "formats": [
+          "HDR10"
+        ],
+        "videoCodec": "HEVC"
       }
     },
     "film-7b1a54c9b349c5f4f718deff": {
@@ -5625,54 +5751,6 @@
         "videoCodec": "HEVC"
       }
     },
-    "film-c1eed779adcb876c6786145b": {
-      "rev": "0000000000000-00000000-0000-4000-8000-000000000000",
-      "value": {
-        "title": "District 9 (2009",
-        "year": "",
-        "poster": "",
-        "description": "",
-        "director": "",
-        "genre": "",
-        "runtime": 0,
-        "rating": 0,
-        "cast": "",
-        "imdb": "",
-        "origin": "",
-        "mood": "",
-        "catalogued": true
-      },
-      "file": {
-        "size": 4859755064,
-        "name": "District 9 (2009.mkv",
-        "container": "MKV",
-        "edition": "",
-        "audio": [
-          {
-            "format": "AAC",
-            "title": "",
-            "language": "eng",
-            "channels": 6,
-            "layout": "5.1",
-            "default": true
-          },
-          {
-            "format": "AAC",
-            "title": "",
-            "language": "eng",
-            "channels": 2,
-            "layout": "",
-            "default": false
-          }
-        ],
-        "width": 1920,
-        "height": 1032,
-        "resolution": "1080p",
-        "aspect": "1.86:1",
-        "formats": [],
-        "videoCodec": "HEVC"
-      }
-    },
     "film-c34e7baa598eb2f29cf1245f": {
       "rev": "1795513998728-76f0ee26-a2de-443c-bd2d-46252a718980",
       "value": {
@@ -7039,6 +7117,49 @@
         "resolution": "1080p",
         "aspect": "1.33:1",
         "formats": [],
+        "videoCodec": "H.264"
+      }
+    },
+    "film-ebd11291d1a512d1661aa008": {
+      "rev": "1797860200277-c52e3042-2d16-4796-a889-b66d47a00ca5",
+      "value": {
+        "title": "The Prestige",
+        "year": "2006",
+        "poster": "https://m.media-amazon.com/images/M/MV5BM2Y0YmM5MWYtZTYzNi00ZjU5LTlmOGYtZDQ4ODQyMjAzNjQ2XkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+        "description": "Robert Angier lives for the roar of the crowd while Alfred Borden lives for the secret. When a botched stunt leaves Angier widowed, his grief curdles into a toxic fixation on Borden's superior technique. The catalyst of loss drives Angier to hunt the mechanics of a rival's trick, leading him into a collision with experimental science and personal ruin. He pivots toward a ruthless vanity, choosing to hollow out his own identity to achieve a flawless stage presence. The cost of this pursuit is a total disintegration of his moral center, as he trades his humanity for the fleeting ecstasy of outshining his enemy.",
+        "director": "Christopher Nolan",
+        "genre": "Drama, Mystery, Sci-Fi",
+        "runtime": 130,
+        "rating": 8.5,
+        "cast": "Christian Bale, Hugh Jackman, Scarlett Johansson",
+        "imdb": "tt0482571",
+        "origin": "United Kingdom, United States",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://raw.githubusercontent.com/aryanxxvii/carribean-desktop/main/public/art/backdrops/tt0482571.jpg"
+      },
+      "file": {
+        "size": 9635931687,
+        "name": "The Prestige (2006).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "Dolby Digital Plus",
+            "title": "",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": true
+          }
+        ],
+        "width": 1920,
+        "height": 800,
+        "resolution": "1080p",
+        "aspect": "2.40:1",
+        "formats": [
+          "SDR"
+        ],
         "videoCodec": "H.264"
       }
     },
