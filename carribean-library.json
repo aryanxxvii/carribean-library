@@ -454,6 +454,49 @@
         "videoCodec": "HEVC"
       }
     },
+    "film-12582589ee36c4226b692a6a": {
+      "rev": "1797833123039-188263f1-ffc9-49e5-bf2a-72060a791954",
+      "value": {
+        "title": "A Complete Unknown",
+        "year": "2024",
+        "poster": "https://m.media-amazon.com/images/M/MV5BYTA2NTA5NDYtMzlkOC00MTQxLWI0NDQtMzk2M2YzMGE4MTkxXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+        "description": "Set in the influential New York City music scene of the early 1960s, \"A Complete Unknown\" follows 19-year-old Minnesota musician Bob Dylan's meteoric rise as a folk singer to concert halls and the top of the charts as his songs and his mystique become a worldwide sensation that culminates in his groundbreaking electric rock-and-roll performance at the Newport Folk Festival in 1965.",
+        "director": "James Mangold",
+        "genre": "Biography, Drama, Music",
+        "runtime": 141,
+        "rating": 7.3,
+        "cast": "Timothée Chalamet, Edward Norton, Elle Fanning",
+        "imdb": "tt11563598",
+        "origin": "United States",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/otugS74HEHdca4aTCtt8HtXvPYV.jpg"
+      },
+      "file": {
+        "size": 10659984736,
+        "name": "A Complete Unknown (2024).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "Dolby Digital Plus",
+            "title": "",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": true
+          }
+        ],
+        "width": 1920,
+        "height": 800,
+        "resolution": "1080p",
+        "aspect": "2.40:1",
+        "formats": [
+          "SDR"
+        ],
+        "videoCodec": "H.264"
+      }
+    },
     "film-12f765c7f80cf03aa6e66531": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": {
@@ -2856,6 +2899,49 @@
         "videoCodec": "H.264"
       }
     },
+    "film-5e7cfca49601a78631a6f7db": {
+      "rev": "1797833123039-47697072-e279-4696-af75-d70be871640c",
+      "value": {
+        "title": "Digger",
+        "year": "2026",
+        "poster": "https://m.media-amazon.com/images/M/MV5BOWNiMjI1MzItMDkwNy00YzNjLWIwYjUtZTM5ZGIyYTVkZDhiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+        "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+        "director": "Alejandro G. Iñárritu",
+        "genre": "Comedy, Drama",
+        "runtime": 106,
+        "rating": 0,
+        "cast": "Tom Cruise, Riz Ahmed, Aetheria Angel",
+        "imdb": "tt31450459",
+        "origin": "United States, United Kingdom, Mexico",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg"
+      },
+      "file": {
+        "size": 6820856860,
+        "name": "Digger (2026).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "AAC",
+            "title": "English",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": true
+          }
+        ],
+        "width": 1920,
+        "height": 1080,
+        "resolution": "1080p",
+        "aspect": "1.78:1",
+        "formats": [
+          "SDR"
+        ],
+        "videoCodec": "H.264"
+      }
+    },
     "film-69cdd67cf293146d3985bfef": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": {
@@ -3120,63 +3206,6 @@
         "videoCodec": "H.264"
       }
     },
-    "film-7007c5b5bd1ed1b116419927": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": {
-        "title": "1917",
-        "year": "2019",
-        "poster": "https://m.media-amazon.com/images/M/MV5BYzkxZjg2NDQtMGVjMy00NWZkLTk0ZDEtZWE3NDYwYjAyMTg1XkEyXkFqcGc@._V1_SX300.jpg",
-        "description": "April 1917, the Western Front. Two British soldiers are sent to deliver an urgent message to an isolated regiment. If the message is not received in time the regiment will walk into a trap and be massacred. To get to the regiment they will need to cross through enemy territory. Time is of the essence and the journey will be fraught with danger.",
-        "director": "Sam Mendes",
-        "genre": "Action, Drama, War",
-        "runtime": 119,
-        "rating": 8.2,
-        "cast": "Dean-Charles Chapman, George MacKay, Daniel Mays",
-        "imdb": "tt8579674",
-        "origin": "United Kingdom, United States",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://raw.githubusercontent.com/aryanxxvii/carribean-desktop/main/public/art/backdrops/tt8579674.jpg"
-      },
-      "file": {
-        "size": 36923856950,
-        "name": "1917 (2019).mkv",
-        "container": "MKV",
-        "edition": "",
-        "audio": [
-          {
-            "format": "Dolby Atmos · Dolby TrueHD",
-            "title": "TrueHD.7.1.Atmos",
-            "language": "eng",
-            "channels": 8,
-            "layout": "7.1",
-            "default": false
-          },
-          {
-            "format": "DTS-HD MA",
-            "title": "DTS-HD.MA.7.1",
-            "language": "eng",
-            "channels": 8,
-            "layout": "7.1",
-            "default": false
-          },
-          {
-            "format": "Dolby Digital",
-            "title": "AC3 6ch",
-            "language": "eng",
-            "channels": 6,
-            "layout": "5.1",
-            "default": false
-          }
-        ],
-        "width": 1920,
-        "height": 1080,
-        "resolution": "1080p",
-        "aspect": "1.78:1",
-        "formats": [],
-        "videoCodec": "H.264"
-      }
-    },
     "film-7063ec1851c3bdc69d4ab04e": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": {
@@ -3317,6 +3346,50 @@
         "aspect": "2.40:1",
         "formats": [],
         "videoCodec": "H.264"
+      }
+    },
+    "film-7605b5a7bbdad308cce3068d": {
+      "rev": "1797833123039-f4504d0f-05db-4acb-ac73-edf23651d1d1",
+      "value": {
+        "title": "Bones and All",
+        "year": "2022",
+        "poster": "https://m.media-amazon.com/images/M/MV5BYjUzMWU0ZTEtMjlhYy00YWEwLTlhOTktNzNkMTlhNGNiYmRlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+        "description": "Virginia, 1988. Having no recollection of her mother, high school outcast Maren plucks up the courage to embark on a long, challenging journey to find her. Instead, as Maren struggles to understand, facing her well-hidden adolescent longings on the fringes of Ronald Reagan-era America, a chance encounter with enigmatic pariah and handsome soulmate Lee gives voice to the unspoken expectations of first love. Now, uneasy feelings and all-consuming impulses take over, and the raw, visceral need for companionship and connection in an indifferent society brings to light the wild side of humankind. More than anything, Maren wants to come to terms with her past to find her place in the world. But what's it like to give in to love, bones and all?",
+        "director": "Luca Guadagnino",
+        "genre": "Drama, Horror, Romance",
+        "runtime": 131,
+        "rating": 6.8,
+        "cast": "Timothée Chalamet, Taylor Russell, Mark Rylance",
+        "imdb": "tt10168670",
+        "origin": "United Kingdom, Italy, United States",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/8sPxa4sdRvjgRG3GgkO8RQxUR9P.jpg"
+      },
+      "file": {
+        "size": 7615598975,
+        "name": "Bones and All (2022).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "Dolby Atmos · Dolby Digital Plus",
+            "title": "Dolby Atmos 5.1",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": true
+          }
+        ],
+        "width": 1920,
+        "height": 1038,
+        "resolution": "1080p",
+        "aspect": "1.85:1",
+        "formats": [
+          "Dolby Vision",
+          "HDR10"
+        ],
+        "videoCodec": "HEVC"
       }
     },
     "film-776d7f539c5441794e367c57": {
@@ -4391,6 +4464,32 @@
         "videoCodec": "HEVC"
       }
     },
+    "film-9f5606bce46320819905aa21": {
+      "rev": "1797833123039-fd4b6277-55c0-4852-83b8-dddbc6bc6d96",
+      "value": {
+        "title": "Project Hail Mary",
+        "year": "2026",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNTkwNzJiYTctNzI3NC00NjE1LTlhYjktY2Q5MTdmMWFmNzcxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+        "description": "Middle school science teacher Ryland Grace (Ryan Gosling) wakes up on a spaceship light-years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: to solve the riddle of the mysterious substance that is causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction... but an unexpected friendship means he may not have to do it alone.",
+        "director": "Phil Lord, Christopher Miller",
+        "genre": "Adventure, Comedy, Sci-Fi",
+        "runtime": 156,
+        "rating": 8.2,
+        "cast": "Ryan Gosling, Sandra Hüller, James Ortiz",
+        "imdb": "tt12042730",
+        "origin": "United States",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg"
+      },
+      "file": {
+        "size": 10553548800,
+        "name": "Project Hail Mary (2026).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": []
+      }
+    },
     "film-a1ed735e983af57caaf82f31": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": {
@@ -4878,65 +4977,6 @@
         "resolution": "1080p",
         "aspect": "2.39:1",
         "formats": [],
-        "videoCodec": "H.264"
-      }
-    },
-    "film-b431f582b11221ba4bdbeb95": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": {
-        "title": "Past Lives",
-        "year": "2023",
-        "poster": "https://m.media-amazon.com/images/M/MV5BYjQyMTNhNjUtN2VmYy00NWRhLTkwOTctMGVmNTBmNDIxYjZhXkEyXkFqcGc@._V1_SX300.jpg",
-        "description": "Nora and Hae Sung, two deeply connected childhood friends, are wrested apart after Nora's family emigrates from South Korea. Twenty years later, they are reunited for one fateful week as they confront notions of love and destiny.",
-        "director": "Celine Song",
-        "genre": "Drama, Romance",
-        "runtime": 105,
-        "rating": 7.8,
-        "cast": "Greta Lee, Teo Yoo, John Magaro",
-        "imdb": "tt13238346",
-        "origin": "United States, South Korea",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://raw.githubusercontent.com/aryanxxvii/carribean-desktop/main/public/art/backdrops/tt13238346.jpg"
-      },
-      "file": {
-        "size": 14354307319,
-        "name": "Past Lives (2023).mkv",
-        "container": "MKV",
-        "edition": "",
-        "audio": [
-          {
-            "format": "Dolby Digital Plus",
-            "title": "Org AMZN Hindi DDP 2.0 ~ 224Kbps",
-            "language": "hin",
-            "channels": 2,
-            "layout": "",
-            "default": true
-          },
-          {
-            "format": "DTS-HD MA",
-            "title": "Surround 5.1",
-            "language": "eng",
-            "channels": 6,
-            "layout": "5.1",
-            "default": true
-          },
-          {
-            "format": "DTS",
-            "title": "Surround 5.1",
-            "language": "eng",
-            "channels": 6,
-            "layout": "5.1",
-            "default": false
-          }
-        ],
-        "width": 1920,
-        "height": 1080,
-        "resolution": "1080p",
-        "aspect": "1.78:1",
-        "formats": [
-          "SDR"
-        ],
         "videoCodec": "H.264"
       }
     },
@@ -5466,63 +5506,6 @@
         "formats": [
           "SDR"
         ],
-        "videoCodec": "H.264"
-      }
-    },
-    "film-cc07fdb9f4abe3317112893e": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": {
-        "title": "The Irishman",
-        "year": "2019",
-        "poster": "https://m.media-amazon.com/images/M/MV5BMTY2YThkNmQtOWJhYy00ZDc3LWEzOGEtMmQwNzM0YjFmZWIyXkEyXkFqcGc@._V1_SX300.jpg",
-        "description": "Frank \"The Irishman\" Sheeran is a man with a lot on his mind. The former labor union high official and hitman, learned to kill serving in Italy during the Second World War. He now looks back on his life and the hits that defined his mob career, maintaining connections with the Bufalino crime family. In particular, the part he claims to have played in the disappearance of his life-long friend, Jimmy Hoffa, the former president of the International Brotherhood of Teamsters, who mysteriously vanished in late July 1975 at the age of 62.",
-        "director": "Martin Scorsese",
-        "genre": "Biography, Crime, Drama",
-        "runtime": 209,
-        "rating": 7.8,
-        "cast": "Robert De Niro, Al Pacino, Joe Pesci",
-        "imdb": "tt1302006",
-        "origin": "United States",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/1RDto0tLo8Fhq7OcwgDaM7nECb7.jpg"
-      },
-      "file": {
-        "size": 26383745340,
-        "name": "The Irishman (2019).mkv",
-        "container": "MKV",
-        "edition": "",
-        "audio": [
-          {
-            "format": "DTS-HD MA",
-            "title": "The.Irishman.2019.1080p.BluRay.REMUX.AVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT",
-            "language": "eng",
-            "channels": 8,
-            "layout": "7.1",
-            "default": false
-          },
-          {
-            "format": "Dolby Digital",
-            "title": "The.Irishman.2019.1080p.BluRay.REMUX.AVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT",
-            "language": "eng",
-            "channels": 6,
-            "layout": "5.1",
-            "default": false
-          },
-          {
-            "format": "Dolby Digital",
-            "title": "The.Irishman.2019.1080p.BluRay.REMUX.AVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT",
-            "language": "eng",
-            "channels": 2,
-            "layout": "",
-            "default": false
-          }
-        ],
-        "width": 1920,
-        "height": 1038,
-        "resolution": "1080p",
-        "aspect": "1.85:1",
-        "formats": [],
         "videoCodec": "H.264"
       }
     },
@@ -6525,49 +6508,6 @@
         "videoCodec": "H.264"
       }
     },
-    "film-ebd11291d1a512d1661aa008": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": {
-        "title": "The Prestige",
-        "year": "2006",
-        "poster": "https://m.media-amazon.com/images/M/MV5BMTM3MzQ5MjQ5OF5BMl5BanBnXkFtZTcwMTQ3NzMzMw@@._V1_SX300.jpg",
-        "description": "In the end of the nineteenth century, in London, Robert Angier, his beloved wife Julia McCullough, and Alfred Borden are friends and assistants of a magician. When Julia accidentally dies during a performance, Robert blames Alfred for her death, and they become enemies. Both become famous and rival magicians, sabotaging the performance of the other on the stage. When Alfred performs a successful trick, Robert becomes obsessed trying to disclose the secret of his competitor with tragic consequences.",
-        "director": "Christopher Nolan",
-        "genre": "Drama, Mystery, Sci-Fi",
-        "runtime": 130,
-        "rating": 8.5,
-        "cast": "Christian Bale, Hugh Jackman, Scarlett Johansson",
-        "imdb": "tt0482571",
-        "origin": "United Kingdom, United States",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://raw.githubusercontent.com/aryanxxvii/carribean-desktop/main/public/art/backdrops/tt0482571.jpg"
-      },
-      "file": {
-        "size": 26232623885,
-        "name": "The Prestige (2006).mkv",
-        "container": "MKV",
-        "edition": "",
-        "audio": [
-          {
-            "format": "DTS-HD MA",
-            "title": "DTS-HD Master Audio / 5.1 / 48 kHz / 3644 kbps / 24-bit",
-            "language": "eng",
-            "channels": 6,
-            "layout": "5.1",
-            "default": true
-          }
-        ],
-        "width": 3840,
-        "height": 1596,
-        "resolution": "4K",
-        "aspect": "2.41:1",
-        "formats": [
-          "HDR10"
-        ],
-        "videoCodec": "HEVC"
-      }
-    },
     "film-ec7b0fccedf26903ae1d58a7": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": {
@@ -6699,57 +6639,6 @@
         "aspect": "1.66:1",
         "formats": [
           "Dolby Vision",
-          "HDR10"
-        ],
-        "videoCodec": "HEVC"
-      }
-    },
-    "film-ef734062e6c469e1abe20857": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": {
-        "title": "Obsession",
-        "year": "2026",
-        "poster": "https://m.media-amazon.com/images/M/MV5BYzc1NWUwMDgtNGZlMS00ZmYzLWIzMzktNmMxMmY1MTUzNWExXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
-        "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-        "director": "Curry Barker",
-        "genre": "Horror, Romance, Thriller",
-        "runtime": 108,
-        "rating": 8,
-        "cast": "Michael Johnston, Inde Navarrette, Cooper Tomlinson",
-        "imdb": "tt37287335",
-        "origin": "United States",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg"
-      },
-      "file": {
-        "size": 21085703754,
-        "name": "Obsession (2026).mkv",
-        "container": "MKV",
-        "edition": "",
-        "audio": [
-          {
-            "format": "Dolby Digital",
-            "title": "VFQ",
-            "language": "fre",
-            "channels": 6,
-            "layout": "5.1",
-            "default": false
-          },
-          {
-            "format": "Dolby Atmos · Dolby Digital Plus",
-            "title": "",
-            "language": "eng",
-            "channels": 6,
-            "layout": "5.1",
-            "default": false
-          }
-        ],
-        "width": 3236,
-        "height": 2152,
-        "resolution": "4K",
-        "aspect": "1.50:1",
-        "formats": [
           "HDR10"
         ],
         "videoCodec": "HEVC"
@@ -7526,50 +7415,6 @@
         "videoCodec": "HEVC"
       }
     },
-    "film-fa65f95481ecb76c4e21bcf0": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": {
-        "title": "Marty Supreme",
-        "year": "2025",
-        "poster": "https://m.media-amazon.com/images/M/MV5BZTRhYjI1MTItMWYwMi00MjY5LWI1OTktMzQwNzA3MWJlN2QyXkEyXkFqcGc@._V1_SX300.jpg",
-        "description": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
-        "director": "Josh Safdie",
-        "genre": "Drama, Sport",
-        "runtime": 149,
-        "rating": 8.1,
-        "cast": "Timothée Chalamet, Gwyneth Paltrow, Odessa A'zion",
-        "imdb": "tt32916440",
-        "origin": "Finland, United States",
-        "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg"
-      },
-      "file": {
-        "size": 28282395589,
-        "name": "Marty Supreme (2025).mkv",
-        "container": "MKV",
-        "edition": "",
-        "audio": [
-          {
-            "format": "Dolby Atmos · Dolby Digital Plus",
-            "title": "",
-            "language": "eng",
-            "channels": 6,
-            "layout": "5.1",
-            "default": true
-          }
-        ],
-        "width": 3832,
-        "height": 1596,
-        "resolution": "4K",
-        "aspect": "2.40:1",
-        "formats": [
-          "Dolby Vision",
-          "HDR10"
-        ],
-        "videoCodec": "HEVC"
-      }
-    },
     "film-fa9f856ea4c058678b8e2be8": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": {
@@ -7897,10 +7742,6 @@
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": true
     },
-    "film-7007c5b5bd1ed1b116419927": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": true
-    },
     "film-75ae50f5b27c60c43187f28f": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": true
@@ -7945,10 +7786,6 @@
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": true
     },
-    "film-b431f582b11221ba4bdbeb95": {
-      "rev": "1795191380965-be9f40f4-d0fe-492a-aa46-38c246f30fe4",
-      "value": false
-    },
     "film-c41ada27375bf588a86fd945": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": true
@@ -7981,19 +7818,11 @@
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": true
     },
-    "film-ebd11291d1a512d1661aa008": {
-      "rev": "1795283744958-db8fd9d0-609a-4e03-92e2-c026046d3370",
-      "value": true
-    },
     "film-ec7b0fccedf26903ae1d58a7": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": true
     },
     "film-eccd108b8b8d5d0a590505e2": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": true
-    },
-    "film-ef734062e6c469e1abe20857": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": true
     },
@@ -8014,10 +7843,6 @@
       "value": true
     },
     "film-fa52445f210a90f60103225a": {
-      "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
-      "value": true
-    },
-    "film-fa65f95481ecb76c4e21bcf0": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": true
     },
