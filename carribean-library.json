@@ -4483,11 +4483,28 @@
         "backdrop": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg"
       },
       "file": {
-        "size": 10553548800,
+        "size": 10553545389,
         "name": "Project Hail Mary (2026).mkv",
         "container": "MKV",
         "edition": "",
-        "audio": []
+        "audio": [
+          {
+            "format": "Dolby Atmos · Dolby Digital Plus",
+            "title": "Original",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": false
+          }
+        ],
+        "width": 3840,
+        "height": 2160,
+        "resolution": "4K",
+        "aspect": "1.78:1",
+        "formats": [
+          "HDR10"
+        ],
+        "videoCodec": "AV1"
       }
     },
     "film-a1ed735e983af57caaf82f31": {
@@ -4978,6 +4995,55 @@
         "aspect": "2.39:1",
         "formats": [],
         "videoCodec": "H.264"
+      }
+    },
+    "film-b431f582b11221ba4bdbeb95": {
+      "rev": "1797838541588-6f8fcfc2-0e67-432d-a73d-d6c5fb446867",
+      "value": {
+        "title": "Past Lives",
+        "year": "2023",
+        "poster": "https://m.media-amazon.com/images/M/MV5BYjQyMTNhNjUtN2VmYy00NWRhLTkwOTctMGVmNTBmNDIxYjZhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+        "description": "In Korea, Na Young, a girl and Hae Sung, a boy are school mates and good friends. They often walk back home together after school. Na Young moves to Canada and then to New York with her parents. Hae Sung continues living in Korea, does his engineering course, goes through a short spell of military service and then takes up a job. Both keep in touch periodically through video chats where they talk of their past and general stuff. Meanwhile in New York, Na has changed her name to Nora, made a name as a playwright and is happily married to Arthur, an American. Hae is keen to meet Nora and visits her in New York where he spends some time with her and Arthur. What has the future in store for Nora and Hae in their relationship?",
+        "director": "Celine Song",
+        "genre": "Drama, Romance",
+        "runtime": 105,
+        "rating": 7.8,
+        "cast": "Greta Lee, Teo Yoo, John Magaro",
+        "imdb": "tt13238346",
+        "origin": "United States, South Korea",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://raw.githubusercontent.com/aryanxxvii/carribean-desktop/main/public/art/backdrops/tt13238346.jpg"
+      },
+      "file": {
+        "size": 5926757046,
+        "name": "Past Lives (2023).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "AAC",
+            "title": "",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": true
+          },
+          {
+            "format": "AAC",
+            "title": "Commentary",
+            "language": "eng",
+            "channels": 2,
+            "layout": "",
+            "default": false
+          }
+        ],
+        "width": 1920,
+        "height": 1040,
+        "resolution": "1080p",
+        "aspect": "1.85:1",
+        "formats": [],
+        "videoCodec": "HEVC"
       }
     },
     "film-b7cbb9956818104cb554f0a7": {
@@ -5507,6 +5573,55 @@
           "SDR"
         ],
         "videoCodec": "H.264"
+      }
+    },
+    "film-cc07fdb9f4abe3317112893e": {
+      "rev": "1797838541587-5218f2d2-9725-4ece-8da4-4dccc9e4e15f",
+      "value": {
+        "title": "The Irishman",
+        "year": "2019",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMTY2YThkNmQtOWJhYy00ZDc3LWEzOGEtMmQwNzM0YjFmZWIyXkEyXkFqcGc@._V1_QL75_UY562_CR2,0,380,562_.jpg",
+        "description": "Frank \"The Irishman\" Sheeran is a man with a lot on his mind. The former labor union high official and hitman, learned to kill serving in Italy during the Second World War. He now looks back on his life and the hits that defined his mob career, maintaining connections with the Bufalino crime family. In particular, the part he claims to have played in the disappearance of his life-long friend, Jimmy Hoffa, the former president of the International Brotherhood of Teamsters, who mysteriously vanished in late July 1975 at the age of 62.",
+        "director": "Martin Scorsese",
+        "genre": "Biography, Crime, Drama",
+        "runtime": 209,
+        "rating": 7.8,
+        "cast": "Robert De Niro, Al Pacino, Joe Pesci",
+        "imdb": "tt1302006",
+        "origin": "United States",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1RDto0tLo8Fhq7OcwgDaM7nECb7.jpg"
+      },
+      "file": {
+        "size": 12590190483,
+        "name": "The Irishman (2019).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "Dolby Digital Plus",
+            "title": "English (7.1) (E-AC3)",
+            "language": "eng",
+            "channels": 8,
+            "layout": "7.1",
+            "default": false
+          },
+          {
+            "format": "Dolby Digital",
+            "title": "English (Descriptive Audio) (AC3)",
+            "language": "eng",
+            "channels": 2,
+            "layout": "",
+            "default": false
+          }
+        ],
+        "width": 1920,
+        "height": 1032,
+        "resolution": "1080p",
+        "aspect": "1.86:1",
+        "formats": [],
+        "videoCodec": "HEVC"
       }
     },
     "film-cc41232a12e7af12b64aad6a": {
