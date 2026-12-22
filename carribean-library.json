@@ -4795,6 +4795,81 @@
         "videoCodec": "H.264"
       }
     },
+    "film-8cc503512e05cc70e6bba206": {
+      "rev": "1797936816887-c7bd9171-b047-4327-b7a1-3666b7364818",
+      "value": {
+        "title": "Mission: Impossible - Fallout",
+        "year": "2018",
+        "poster": "https://m.media-amazon.com/images/M/MV5BZmUwZTg2YmMtMmZjOS00ZDYwLWI2ZDgtZDcyY2ZmMWMwZDdlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+        "description": "Two years after Ethan Hunt had successfully captured Solomon Lane, the remnants of the Syndicate have reformed into another organization called the Apostles. Under the leadership of a mysterious fundamentalist known only as John Lark, the organization is planning on acquiring three plutonium cores. Ethan and his team are sent to Berlin to intercept them, but the mission fails when Ethan saves Luther and the Apostles escape with the plutonium. With CIA agent August Walker joining the team, Ethan and his allies must now find the plutonium cores before it's too late.",
+        "director": "Christopher McQuarrie",
+        "genre": "Action, Adventure, Thriller",
+        "runtime": 147,
+        "rating": 7.7,
+        "cast": "Tom Cruise, Henry Cavill, Ving Rhames",
+        "imdb": "tt4912910",
+        "origin": "United States, China, France, Norway, United Arab Emirates, United Kingdom",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/5jnoAA74Qwb5w6B9FMvnc20n6Ie.jpg"
+      },
+      "file": {
+        "size": 21135843534,
+        "name": "Mission Impossible - Fallout (2018).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "AAC",
+            "title": "",
+            "language": "eng",
+            "channels": 8,
+            "layout": "7.1",
+            "default": true
+          },
+          {
+            "format": "AAC",
+            "title": "Commentary 1",
+            "language": "eng",
+            "channels": 2,
+            "layout": "",
+            "default": false
+          },
+          {
+            "format": "AAC",
+            "title": "Commentary 2",
+            "language": "eng",
+            "channels": 2,
+            "layout": "",
+            "default": false
+          },
+          {
+            "format": "AAC",
+            "title": "Commentary 3",
+            "language": "eng",
+            "channels": 2,
+            "layout": "",
+            "default": false
+          },
+          {
+            "format": "AAC",
+            "title": "Isolated Score",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": false
+          }
+        ],
+        "width": 3840,
+        "height": 2028,
+        "resolution": "4K",
+        "aspect": "1.89:1",
+        "formats": [
+          "HDR10"
+        ],
+        "videoCodec": "HEVC"
+      }
+    },
     "film-8ec9bdef625cadaff98665dd": {
       "rev": "0000000000001-00000000-0000-4000-8000-000000000000",
       "value": {
@@ -6621,6 +6696,55 @@
         "aspect": "2.40:1",
         "formats": [],
         "videoCodec": "H.264"
+      }
+    },
+    "film-ced3b8b30f0737b4236062a2": {
+      "rev": "0000000000000-00000000-0000-4000-8000-000000000000",
+      "value": {
+        "title": "Twelve Monkeys",
+        "year": "1995",
+        "poster": "",
+        "description": "",
+        "director": "",
+        "genre": "",
+        "runtime": 0,
+        "rating": 0,
+        "cast": "",
+        "imdb": "",
+        "origin": "",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/mKIkGoyuR71qz6FdiEiOjxvBQcS.jpg"
+      },
+      "file": {
+        "size": 5715544678,
+        "name": "Twelve Monkeys (1995).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "Dolby Digital Plus",
+            "title": "E-AC-3",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": true
+          },
+          {
+            "format": "Dolby Digital",
+            "title": "Commentary by Terry Gilliam and producer Charles Roven",
+            "language": "eng",
+            "channels": 2,
+            "layout": "",
+            "default": false
+          }
+        ],
+        "width": 1920,
+        "height": 1040,
+        "resolution": "1080p",
+        "aspect": "1.85:1",
+        "formats": [],
+        "videoCodec": "HEVC"
       }
     },
     "film-d06dbdfa01e7eda175c37d2c": {
