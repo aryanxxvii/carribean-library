@@ -3213,6 +3213,58 @@
         "videoCodec": "H.264"
       }
     },
+    "film-5bd872795cccb1d246355d2c": {
+      "rev": "1797915678419-14471c5a-9408-4f82-a8ca-94eecbd3e5ed",
+      "value": {
+        "title": "Jackie Brown",
+        "year": "1997",
+        "poster": "https://m.media-amazon.com/images/M/MV5BZmUxZjY3MDktNGI5NS00MTQ5LWE0YWItZWQzNmZhNjhkZDYyXkEyXkFqcGc@._V1_QL75_UY562_CR2,0,380,562_.jpg",
+        "description": "The middle-aged stewardess Jackie Brown smuggles money from Mexico to Los Angeles for the arms dealer Ordell Robbie. When she gets caught by the agents Ray Nicolet and Mark Dargus with ten thousand dollars and cocaine in her purse, they propose a deal to her to help them to arrest Ordell in exchange of her freedom. Meanwhile Ordell asks the 56-year-old Max Cherry, who runs a bail bond business, to release Jackie Brown with the intention of eliminating her. Jackie suspects of Ordell's intention and plots a complicated confidence game with Max to steal half a million dollars from Ordell.",
+        "director": "Quentin Tarantino",
+        "genre": "Crime, Drama, Thriller",
+        "runtime": 154,
+        "rating": 7.5,
+        "cast": "Pam Grier, Samuel L. Jackson, Robert Forster",
+        "imdb": "tt0119396",
+        "origin": "United States",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/gvaeY5kz3wHrMU6xLdnybziwYXw.jpg"
+      },
+      "file": {
+        "size": 5551386393,
+        "name": "Jackie Brown (1997).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "Dolby Digital",
+            "title": "Italiano AC3 5.1",
+            "language": "ita",
+            "channels": 6,
+            "layout": "5.1",
+            "default": true
+          },
+          {
+            "format": "Dolby Digital",
+            "title": "English AC3 5.1",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": false
+          }
+        ],
+        "width": 3840,
+        "height": 2076,
+        "resolution": "4K",
+        "aspect": "1.85:1",
+        "formats": [
+          "Dolby Vision",
+          "HDR10"
+        ],
+        "videoCodec": "HEVC"
+      }
+    },
     "film-5c1ee98dbb7432ee0c53d925": {
       "rev": "1797860200276-0a447310-c3da-4692-aedf-ece8dbd356bf",
       "value": {
@@ -4846,7 +4898,7 @@
       },
       "file": {
         "size": 20695497005,
-        "name": "Mission Impossible The Final Reckoning (2025).mkv",
+        "name": "Mission Impossible - The Final Reckoning (2025).mkv",
         "container": "MKV",
         "edition": "",
         "audio": [
@@ -4975,6 +5027,57 @@
           "HDR10"
         ],
         "videoCodec": "AV1"
+      }
+    },
+    "film-a0935961181cb110b4249e63": {
+      "rev": "1797915678419-ded50220-cebd-49ae-89fc-4ac4526aa3a4",
+      "value": {
+        "title": "Mission: Impossible - Rogue Nation",
+        "year": "2015",
+        "poster": "https://m.media-amazon.com/images/M/MV5BZjUwZjg2ZjAtY2RhZi00YmZjLTlhNGQtOWQwNDk1MjhhM2NhXkEyXkFqcGc@._V1_QL75_UX380_CR0,10,380,562_.jpg",
+        "description": "CIA chief Hunley (Baldwin) convinces a Senate committee to disband the IMF (Impossible Mission Force), of which Ethan Hunt (Cruise) is a key member. Hunley argues that the IMF is too reckless. Now on his own, Hunt goes after a shadowy and deadly rogue organization called the Syndicate.",
+        "director": "Christopher McQuarrie",
+        "genre": "Action, Adventure, Thriller",
+        "runtime": 131,
+        "rating": 7.4,
+        "cast": "Tom Cruise, Rebecca Ferguson, Jeremy Renner",
+        "imdb": "tt2381249",
+        "origin": "United States, China, United Kingdom, Austria, Morocco, Hong Kong",
+        "mood": "",
+        "catalogued": true,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/vYIUN5rrCncHFY8WvcuXQlM4hk5.jpg"
+      },
+      "file": {
+        "size": 13444502135,
+        "name": "Mission Impossible - Rogue Nation (2015).mkv",
+        "container": "MKV",
+        "edition": "",
+        "audio": [
+          {
+            "format": "Dolby Atmos · Dolby TrueHD",
+            "title": "English TrueHD Atmos 7.1 @ 4895 Kbps - Original",
+            "language": "eng",
+            "channels": 8,
+            "layout": "7.1",
+            "default": true
+          },
+          {
+            "format": "Dolby Digital",
+            "title": "English AC3 5.1 @ 640 Kbps",
+            "language": "eng",
+            "channels": 6,
+            "layout": "5.1",
+            "default": false
+          }
+        ],
+        "width": 3840,
+        "height": 1600,
+        "resolution": "4K",
+        "aspect": "2.40:1",
+        "formats": [
+          "HDR10"
+        ],
+        "videoCodec": "HEVC"
       }
     },
     "film-a1ed735e983af57caaf82f31": {
