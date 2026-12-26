@@ -6699,22 +6699,22 @@
       }
     },
     "film-ced3b8b30f0737b4236062a2": {
-      "rev": "0000000000000-00000000-0000-4000-8000-000000000000",
+      "rev": "1797936840396-399094a8-f48f-4fa0-8168-cdea5b563338",
       "value": {
-        "title": "Twelve Monkeys",
-        "year": "1995",
-        "poster": "",
-        "description": "",
-        "director": "",
-        "genre": "",
-        "runtime": 0,
-        "rating": 0,
-        "cast": "",
-        "imdb": "",
-        "origin": "",
+        "title": "12 Monkeys",
+        "year": "1996",
+        "poster": "https://m.media-amazon.com/images/M/MV5BMDQwNDY0M2MtOGFmNy00ZjI5LTkzN2ItMzg5M2IwZTZjY2MyXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/mKIkGoyuR71qz6FdiEiOjxvBQcS.jpg",
+        "description": "James Cole, a prisoner of the state in the year 2035, can earn parole if he agrees to travel back in time and thwart a devastating plague. The virus has wiped out most of the Earth's population and the remainder live underground because the air is poisonous. Returning to the year 1990, six years before the start of the plague, Cole is soon imprisoned in a psychiatric facility because his warnings sound like mad ravings. There he meets a scientist named Dr. Kathryn Railly and Jeffrey Goines, the mad son of an eminent virologist. Cole is returned by the authorities to the year 2035, and finally ends up at his intended destination in 1996. He kidnaps Dr. Railly in order to enlist her help in his quest. Cole discovers graffiti by an apparent animal rights group called the Army of the Twelve Monkeys, but as he delves into the mystery, he hears voices, loses his bearings, and doubts his own sanity. He must figure out if Goines, who seems to be a raving lunatic, holds the key to the puzzle.",
+        "director": "Terry Gilliam",
+        "genre": "Mystery, Sci-Fi, Thriller",
+        "runtime": 129,
+        "rating": 8,
+        "cast": "Bruce Willis, Madeleine Stowe, Brad Pitt",
+        "imdb": "tt0114746",
+        "origin": "United Kingdom, France, United States, Germany",
         "mood": "",
-        "catalogued": true,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/mKIkGoyuR71qz6FdiEiOjxvBQcS.jpg"
+        "catalogued": true
       },
       "file": {
         "size": 5715544678,
